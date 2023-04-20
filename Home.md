@@ -1,5 +1,5 @@
-Welcome in my Nagios repository!
+Welcome!
 
-Here I will upload some plugins for the Nagios NCPA agent and also some independant plugins.
+Here is the repository for the Nagios NCPA plugin check_debian_updates.sh.
 
-Feel free to use them, to fork them or to adjust them for your needs.
+Feel free to use it or to fork it!
